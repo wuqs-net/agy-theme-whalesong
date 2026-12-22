@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="coinBg" cx="38%" cy="30%" r="72%">
+      <stop offset="0%" stop-color="#1A355C"/>
+      <stop offset="55%" stop-color="#0E1D35"/>
+      <stop offset="100%" stop-color="#08101C"/>
+    </radialGradient>
+    <linearGradient id="goldRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2C4"/>
+      <stop offset="48%" stop-color="#ECC974"/>
+      <stop offset="100%" stop-color="#9E762A"/>
+    </linearGradient>
+    <linearGradient id="whaleBody" x1="15%" y1="10%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#8DE9FF"/>
+      <stop offset="42%" stop-color="#4B9BFF"/>
+      <stop offset="100%" stop-color="#1E4B9E"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6CE3E8" stop-opacity="0.20"/>
+      <stop offset="50%" stop-color="#79C6FF" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#6CE3E8" stop-opacity="0.20"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="44%">
+      <stop offset="0%" stop-color="#6CE3E8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#08101C" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer abyssal sapphire wax-seal medallion -->
+  <circle cx="128" cy="128" r="118" fill="url(#coinBg)" stroke="url(#goldRim)" stroke-width="5"/>
+  <circle cx="128" cy="128" r="106" fill="none" stroke="#6CE3E8" stroke-width="1.6" stroke-dasharray="4 6" opacity="0.62"/>
+  <circle cx="128" cy="128" r="98" fill="url(#glow)"/>
+
+  <!-- Delicate white maid-lace ruffle crown arc along upper rim -->
+  <g fill="none" stroke="#EAF3FF" stroke-width="2.6" stroke-linecap="round" opacity="0.88">
+    <path d="M74,56 Q82,42 94,48 Q104,35 118,43 Q128,32 138,43 Q152,35 162,48 Q174,42 182,56"/>
+  </g>
+  <!-- Tiny sky-blue maid bow accent on right crest -->
+  <g transform="translate(178,60) rotate(28)">
+    <path d="M0,0 L-12,-6 L-10,6 Z M0,0 L12,-6 L10,6 Z" fill="#6CC8FF" stroke="#EAF3FF" stroke-width="1"/>
+    <circle r="3" fill="#EAF3FF"/>
+  </g>
+
+  <!-- Bioluminescent water spout droplets -->
+  <g fill="none" stroke="#9BEBFF" stroke-width="3.2" stroke-linecap="round">
+    <path d="M118,92 C117,76 105,68 96,74"/>
+    <path d="M126,90 C128,74 140,67 149,73"/>
+  </g>
+  <circle cx="122" cy="64" r="5" fill="#FFF2C4"/>
+  <circle cx="92" cy="79" r="3.4" fill="#8DE9FF"/>
+  <circle cx="153" cy="78" r="3.4" fill="#8DE9FF"/>
+
+  <!-- Iconic Chubby Whale ("蓝色大肥鱼") -->
+  <path d="M58,136 C56,102 86,84 124,92 C148,97 161,115 169,129 C176,117 188,104 201,102 C198,118 190,130 180,137 C192,143 199,153 202,163 C189,161 174,154 164,148 C148,168 112,176 84,167 C67,161 59,150 58,136 Z" fill="url(#whaleBody)" stroke="#EAF3FF" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- Soft pearlescent belly grooves -->
+  <path d="M68,148 C90,164 128,166 156,149 C136,156 96,156 68,148 Z" fill="#EAF3FF" opacity="0.82"/>
+  <path d="M84,154 Q112,162 140,154" fill="none" stroke="#4B9BFF" stroke-width="1.4" opacity="0.55"/>
+
+  <!-- Cheerful anime sparkle eye & blush -->
+  <circle cx="88" cy="126" r="6.2" fill="#08101C"/>
+  <circle cx="86.2" cy="124" r="2.2" fill="#FFFFFF"/>
+  <circle cx="90.5" cy="128.5" r="1.1" fill="#8DE9FF"/>
+  <ellipse cx="98" cy="136" rx="6" ry="3.2" fill="#FF9EC4" opacity="0.46"/>
+
+  <!-- Curling pelagic waves beneath the whale -->
+  <path d="M44,182 Q72,168 100,182 T156,182 T212,182" fill="none" stroke="url(#waveGrad)" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M62,196 Q95,184 128,196 T194,196" fill="none" stroke="url(#goldRim)" stroke-width="2.2" stroke-linecap="round" opacity="0.82"/>
+
+  <!-- Four cardinal golden compass pips -->
+  <path d="M128,18 L131,26 L128,30 L125,26 Z" fill="#FFF2C4"/>
+  <path d="M128,238 L131,230 L128,226 L125,230 Z" fill="#FFF2C4"/>
+  <path d="M18,128 L26,125 L30,128 L26,131 Z" fill="#FFF2C4"/>
+  <path d="M238,128 L230,125 L226,128 L230,131 Z" fill="#FFF2C4"/>
+</svg>

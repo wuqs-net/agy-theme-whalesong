@@ -1,0 +1,57 @@
+{
+  "id": "deepseek-whalesong-light",
+  "label": "DeepSeek Whalesong",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3F8FD",
+    "foreground": "#102136",
+    "primary": "#1E63CC",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#0D6B7E",
+    "sidebar": "#E8F1FBE8",
+    "card": "#FFFFFF",
+    "homeGlow": "#2B7AE01F",
+    "border": "#1B559926",
+    "cardBorder": "#1E63CC2E",
+    "sidebarStrong": "#DCEAF8F5",
+    "cardStrong": "#F6FAFF",
+    "borderStrong": "#1B559952",
+    "cardBorderStrong": "#1E63CC5C",
+    "link": "#1657B8",
+    "success": "#117A54",
+    "warning": "#946308",
+    "error": "#C42E4C"
+  },
+  "syntax": {
+    "comment": "#4B647F",
+    "punctuation": "#3E5670",
+    "property": "#0D6B7E",
+    "deleted": "#C42E4C",
+    "inserted": "#117A54",
+    "tag": "#1E63CC",
+    "constant": "#8F5A0A",
+    "number": "#B34B1D",
+    "string": "#117451",
+    "attrName": "#2757A8",
+    "builtin": "#464BB8",
+    "operator": "#0D6B7E",
+    "variable": "#102136",
+    "attrValue": "#117451",
+    "keyword": "#1B56BD",
+    "function": "#0E668A",
+    "className": "#8A5808",
+    "regex": "#A82D65"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.webp",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.72
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "deepseek-whalesong",
+  "displayName": "DeepSeek Whalesong",
+  "version": "1.0.0",
+  "description": "Paired Dark & Light Antigravity UI theme inspired by DeepSeek-tan (蓝色大肥鱼 / 鲸鱼娘女仆): abyssal marine navy & sunlit seafoam porcelain surfaces, luminous cerulean & filigree gold accents, 2K sidebar-safe Home art, and animated Chat SVGs.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Apply the DeepSeek Whalesong Dark theme",
+    "Switch to the DeepSeek Whalesong Light theme",
+    "Customize the DeepSeek Whalesong palette or wallpaper opacity"
+  ],
+  "author": {
+    "name": "wuqs-net",
+    "url": "https://github.com/wuqs-net"
+  },
+  "homepage": "https://github.com/wuqs-net/agy-theme-whalesong",
+  "repository": "https://github.com/wuqs-net/agy-theme-whalesong",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "dark",
+    "light",
+    "deepseek",
+    "whalesong",
+    "whale",
+    "ocean",
+    "cerulean",
+    "anime"
+  ]
+}
