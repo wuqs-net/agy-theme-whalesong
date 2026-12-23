@@ -3,29 +3,22 @@
     <style>
       @keyframes floatSlow {
         0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-9px); }
+        50% { transform: translateY(-8px); }
       }
       @keyframes floatGentle {
         0%, 100% { transform: translateY(0px); }
         50% { transform: translateY(7px); }
       }
-      @keyframes twinkle {
-        0%, 100% { opacity: 0.32; }
-        50% { opacity: 0.85; }
+      @keyframes pulseSoft {
+        0%, 100% { opacity: 0.30; }
+        50% { opacity: 0.78; }
       }
-      @keyframes spinSlow {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
-      }
-      .float-slow { animation: floatSlow 9s ease-in-out infinite; }
-      .float-gentle { animation: floatGentle 11s ease-in-out infinite; }
-      .twinkle-a { animation: twinkle 5.2s ease-in-out infinite; }
-      .twinkle-b { animation: twinkle 7.4s ease-in-out 1.8s infinite; }
-      .spin-slow { animation: spinSlow 95s linear infinite; }
+      .float-slow { animation: floatSlow 9.5s ease-in-out infinite; }
+      .float-gentle { animation: floatGentle 11.5s ease-in-out infinite; }
+      .pulse-a { animation: pulseSoft 5.6s ease-in-out infinite; }
+      .pulse-b { animation: pulseSoft 7.2s ease-in-out 1.8s infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .float-slow, .float-gentle, .twinkle-a, .twinkle-b, .spin-slow {
-          animation: none !important;
-        }
+        .float-slow, .float-gentle, .pulse-a, .pulse-b { animation: none !important; }
       }
     </style>
 
@@ -39,19 +32,19 @@
       <stop offset="100%" stop-color="#F3F8FD" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="edgeGlowR" cx="100%" cy="78%" r="40%">
-      <stop offset="0%" stop-color="#58D6E8" stop-opacity="0.15"/>
+      <stop offset="0%" stop-color="#58D6E8" stop-opacity="0.14"/>
       <stop offset="55%" stop-color="#3B8CE8" stop-opacity="0.06"/>
       <stop offset="100%" stop-color="#F3F8FD" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="azureStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E63CC" stop-opacity="0.58"/>
-      <stop offset="55%" stop-color="#3B8CE8" stop-opacity="0.40"/>
-      <stop offset="100%" stop-color="#0D6B7E" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#1E63CC" stop-opacity="0.56"/>
+      <stop offset="55%" stop-color="#3B8CE8" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#0D6B7E" stop-opacity="0.12"/>
     </linearGradient>
     <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#C48E29" stop-opacity="0.62"/>
-      <stop offset="55%" stop-color="#9E6E16" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#8A5D12" stop-opacity="0.12"/>
+      <stop offset="0%" stop-color="#C48E29" stop-opacity="0.58"/>
+      <stop offset="55%" stop-color="#9E6E16" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#8A5D12" stop-opacity="0.10"/>
     </linearGradient>
     <linearGradient id="flukeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#3B8CE8"/>
@@ -60,105 +53,74 @@
     </linearGradient>
   </defs>
 
-  <!-- Crisp sunlit seafoam reading canvas (central 56% empty) -->
+  <!-- Crisp sunlit seafoam reading canvas (central 56% empty; ZERO 4-point stars, ZERO bottom-right badge) -->
   <rect width="1600" height="900" fill="url(#chatBgLight)"/>
   <rect width="1600" height="900" fill="url(#edgeGlowL)"/>
   <rect width="1600" height="900" fill="url(#edgeGlowR)"/>
 
-  <!-- LEFT MARGIN DECOR (x: 0..310) -->
+  <!-- LEFT MARGIN AMBIENT OCEAN WAVES, SONAR RIPPLES & ABSTRACT FLUKE ARCS -->
   <g>
-    <circle cx="24" cy="112" r="244" fill="none" stroke="url(#azureStroke)" stroke-width="1.35" opacity="0.52"/>
-    <circle cx="24" cy="112" r="186" fill="none" stroke="url(#goldStroke)" stroke-width="1.15" stroke-dasharray="4 9" opacity="0.46"/>
-    <path d="M0,560 Q145,512 256,574" fill="none" stroke="url(#azureStroke)" stroke-width="1.2" opacity="0.40"/>
-    <path d="M0,592 Q132,548 228,604" fill="none" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="3 7" opacity="0.34"/>
+    <path d="M-24,132 C56,82 146,162 248,108" fill="none" stroke="url(#azureStroke)" stroke-width="1.6" opacity="0.48"/>
+    <path d="M-24,162 C62,114 148,192 266,140" fill="none" stroke="url(#goldStroke)" stroke-width="1.1" stroke-dasharray="4 8" opacity="0.40"/>
+    <path d="M-24,192 C52,152 134,218 220,180" fill="none" stroke="url(#azureStroke)" stroke-width="1" opacity="0.30"/>
 
-    <!-- Flat minimalist concentric sonar rings -->
-    <g transform="translate(154,196)">
+    <g transform="translate(148,256)">
       <g class="float-slow" fill="none">
-        <circle r="16" stroke="#1E63CC" stroke-width="1" opacity="0.42"/>
-        <circle r="8" stroke="#0D6B7E" stroke-width="1.1" opacity="0.62"/>
-        <circle r="2.2" fill="#1E63CC" opacity="0.78"/>
-      </g>
-    </g>
-    <g transform="translate(226,282)">
-      <g class="float-gentle" fill="none">
-        <circle r="9" stroke="#2D78DC" stroke-width="0.9" opacity="0.46"/>
-        <circle r="2" fill="#0D6B7E" opacity="0.66"/>
-      </g>
-    </g>
-    <g transform="translate(132,710)">
-      <g class="float-gentle" fill="none">
-        <circle r="13" stroke="#1E63CC" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.44"/>
-        <circle r="5.5" stroke="#B88324" stroke-width="1" opacity="0.62"/>
+        <circle r="18" stroke="#1E63CC" stroke-width="1" opacity="0.38"/>
+        <circle r="9" stroke="#0D6B7E" stroke-width="1.1" opacity="0.58"/>
+        <circle r="2.2" fill="#1E63CC" opacity="0.72"/>
       </g>
     </g>
 
-    <g transform="translate(254,126)">
-      <g class="twinkle-a">
-        <path d="M0,-12 Q2,-2 12,0 Q2,2 0,12 Q-2,2 -12,0 Q-2,-2 0,-12 Z" fill="#C48E29"/>
+    <g transform="translate(116,474)" opacity="0.44">
+      <g class="float-gentle">
+        <path d="M0,14 C0,-6 -13,-22 -28,-24 C-16,-16 -6,-6 0,5 C6,-6 16,-16 28,-24 C13,-22 0,-6 0,14 Z" fill="url(#flukeGrad)"/>
+        <path d="M-30,22 Q-15,15 0,22 T30,22" fill="none" stroke="#1E63CC" stroke-width="1.3" stroke-linecap="round" opacity="0.56"/>
       </g>
     </g>
-    <g transform="translate(86,510)">
-      <g class="twinkle-b">
-        <path d="M0,-9 Q1.6,-1.6 9,0 Q1.6,1.6 0,9 Q-1.6,1.6 -9,0 Q-1.6,-1.6 0,-9 Z" fill="#2D78DC"/>
-      </g>
-    </g>
-    <g transform="translate(212,776)">
-      <g class="twinkle-a">
-        <path d="M0,-8 Q1.4,-1.4 8,0 Q1.4,1.4 0,8 Q-1.4,1.4 -8,0 Q-1.4,-1.4 0,-8 Z" fill="#C48E29"/>
-      </g>
-    </g>
+
+    <path d="M-20,702 C78,644 176,722 276,684" fill="none" stroke="url(#azureStroke)" stroke-width="1.4" opacity="0.42"/>
+    <path d="M-20,736 C82,684 174,758 264,726" fill="none" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="3 7" opacity="0.34"/>
+    <path d="M-20,772 C74,728 164,792 248,766" fill="none" stroke="url(#azureStroke)" stroke-width="0.95" opacity="0.26"/>
+
+    <circle cx="222" cy="186" r="2.2" fill="#B88324" class="pulse-a"/>
+    <circle cx="84" cy="368" r="2.0" fill="#1E63CC" class="pulse-b"/>
+    <circle cx="204" cy="612" r="1.9" fill="#0D6B7E" class="pulse-a"/>
+    <circle cx="128" cy="812" r="2.2" fill="#B88324" class="pulse-b"/>
   </g>
 
-  <!-- RIGHT MARGIN DECOR (x: 1290..1600) -->
+  <!-- RIGHT MARGIN AMBIENT OCEAN WAVES, SONAR RIPPLES & ABSTRACT FLUKE ARCS -->
   <g>
-    <path d="M1356,94 Q1476,144 1600,118" fill="none" stroke="url(#azureStroke)" stroke-width="1.25" opacity="0.44"/>
-    <path d="M1394,126 Q1500,166 1600,148" fill="none" stroke="url(#goldStroke)" stroke-width="1" stroke-dasharray="4 8" opacity="0.38"/>
+    <path d="M1344,108 C1434,158 1518,92 1624,142" fill="none" stroke="url(#azureStroke)" stroke-width="1.5" opacity="0.46"/>
+    <path d="M1374,140 C1456,184 1532,126 1624,172" fill="none" stroke="url(#goldStroke)" stroke-width="1.05" stroke-dasharray="4 8" opacity="0.36"/>
 
-    <g transform="translate(1464,198)">
+    <g transform="translate(1476,226)">
       <g class="float-slow" fill="none">
-        <circle r="14" stroke="#1E63CC" stroke-width="1" opacity="0.44"/>
-        <circle r="6" stroke="#0D6B7E" stroke-width="1" opacity="0.64"/>
-        <circle r="2" fill="#B88324" opacity="0.80"/>
-      </g>
-    </g>
-    <g transform="translate(1386,284)">
-      <g class="twinkle-b">
-        <path d="M0,-10 Q1.8,-1.8 10,0 Q1.8,1.8 0,10 Q-1.8,1.8 -10,0 Q-1.8,-1.8 0,-10 Z" fill="#C48E29"/>
-      </g>
-    </g>
-    <g transform="translate(1512,354)">
-      <g class="float-gentle" fill="none">
-        <circle r="8" stroke="#2D78DC" stroke-width="0.9" opacity="0.44"/>
-        <circle r="1.8" fill="#1E63CC" opacity="0.66"/>
+        <circle r="15" stroke="#1E63CC" stroke-width="1" opacity="0.40"/>
+        <circle r="7" stroke="#0D6B7E" stroke-width="1" opacity="0.60"/>
+        <circle r="2" fill="#B88324" opacity="0.78"/>
       </g>
     </g>
 
-    <!-- Bottom-Right Abstract Pelagic Sonar & Geometric Fluke Crest (zero cartoon whale) -->
-    <g transform="translate(1456,748)">
-      <g class="spin-slow" opacity="0.50">
-        <circle r="102" fill="none" stroke="url(#goldStroke)" stroke-width="1.2" stroke-dasharray="4 9"/>
-        <line x1="0" y1="-102" x2="0" y2="-114" stroke="#B88324" stroke-width="1.4"/>
-        <line x1="0" y1="102" x2="0" y2="114" stroke="#B88324" stroke-width="1.4"/>
-        <line x1="-102" y1="0" x2="-114" y2="0" stroke="#B88324" stroke-width="1.4"/>
-        <line x1="102" y1="0" x2="114" y2="0" stroke="#B88324" stroke-width="1.4"/>
+    <g transform="translate(1414,424)" opacity="0.44">
+      <g class="float-gentle">
+        <path d="M-26,0 Q-13,-9 0,0 T26,0" fill="none" stroke="#1E63CC" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M-18,9 Q-9,3 0,9 T18,9" fill="none" stroke="#B88324" stroke-width="1.1" stroke-linecap="round" opacity="0.68"/>
       </g>
-      <circle r="80" fill="#FFFFFF" fill-opacity="0.72" stroke="url(#azureStroke)" stroke-width="1.4"/>
-      <circle r="58" fill="none" stroke="#2D78DC" stroke-width="0.9" opacity="0.28"/>
+    </g>
 
+    <path d="M1324,782 C1418,718 1516,784 1624,734" fill="none" stroke="url(#azureStroke)" stroke-width="1.6" opacity="0.42"/>
+    <path d="M1352,816 C1442,756 1528,816 1624,772" fill="none" stroke="url(#goldStroke)" stroke-width="1.1" stroke-dasharray="4 8" opacity="0.34"/>
+    <path d="M1384,852 C1468,798 1546,846 1624,812" fill="none" stroke="url(#azureStroke)" stroke-width="1" opacity="0.26"/>
+    <g transform="translate(1494,724)" opacity="0.38">
       <g class="float-slow">
-        <line x1="-54" y1="18" x2="54" y2="18" stroke="url(#goldStroke)" stroke-width="1.2" opacity="0.62"/>
-        <path d="M-46,18 C-34,-14 -8,-28 12,-8 C24,4 34,6 46,-4" fill="none" stroke="url(#flukeGrad)" stroke-width="4.6" stroke-linecap="round" opacity="0.82"/>
-        <path d="M0,18 C0,-8 -16,-28 -36,-32 C-20,-21 -8,-8 0,6 C8,-8 20,-21 36,-32 C16,-28 0,-8 0,18 Z" fill="url(#flukeGrad)" opacity="0.84"/>
-        <path d="M-38,30 Q-19,21 0,30 T38,30" fill="none" stroke="#1E63CC" stroke-width="1.7" stroke-linecap="round" opacity="0.64"/>
-        <circle cx="0" cy="-40" r="2.8" fill="#B88324"/>
+        <path d="M0,22 C0,-10 -20,-34 -44,-38 C-24,-25 -10,-9 0,8 C10,-9 24,-25 44,-38 C20,-34 0,-10 0,22 Z" fill="url(#flukeGrad)"/>
       </g>
     </g>
 
-    <g transform="translate(1332,692)">
-      <g class="twinkle-a">
-        <path d="M0,-9 Q1.6,-1.6 9,0 Q1.6,1.6 0,9 Q-1.6,1.6 -9,0 Q-1.6,-1.6 0,-9 Z" fill="#2D78DC"/>
-      </g>
-    </g>
+    <circle cx="1384" cy="276" r="2.1" fill="#B88324" class="pulse-b"/>
+    <circle cx="1526" cy="342" r="1.9" fill="#1E63CC" class="pulse-a"/>
+    <circle cx="1508" cy="572" r="2.2" fill="#0D6B7E" class="pulse-b"/>
+    <circle cx="1364" cy="692" r="2.0" fill="#B88324" class="pulse-a"/>
   </g>
 </svg>
